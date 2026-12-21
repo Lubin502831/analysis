@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 占位图标:与桌面插件悬浮圆同一个样子(墨色圆面、白色外环、白色「A」和薄荷色的「I」)。
+       浏览器标签图标(frontend/index.html)和页头图标(App.vue)都引用这一个文件;
+       定制时用客户自己的图标整体替换本文件即可,文件名不要变。 -->
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c333e"/>
+      <stop offset="1" stop-color="#171a20"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="31" fill="#ffffff"/>
+  <circle cx="32" cy="32" r="28" fill="url(#face)"/>
+  <path fill="#ffffff" fill-rule="evenodd" d="M26.65 21.08 28.61 21.08 36.15 42.92 19.11 42.92ZM27.3 28.51 27.96 28.51 28.86 34.18 26.4 34.18ZM25.63 38.99 29.62 38.99 30.25 42.92 25.01 42.92Z"/>
+  <rect x="38.33" y="21.08" width="6.55" height="21.84" fill="#3ddcb4"/>
+</svg>

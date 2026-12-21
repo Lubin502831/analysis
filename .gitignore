@@ -1,0 +1,38 @@
+# 运行数据与测试产物
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# 构建产物
+fund-analysis
+fund-analysis.exe
+*.exe~
+backend/dist/
+# 根目录的 config.yaml 是本机运行配置(含个人 API Key),不进仓库;
+# backend/config.yaml 是不含密钥的模板,构建时要用,要进仓库
+/config.yaml
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+# 脚手架残留(没有任何地方引用,不参与构建),见其中说明
+frontend/_template-leftovers/
+
+# IDE / 日志 / 开发助手
+.idea/
+.vscode/
+.zcode/
+*.log
+
+# 桌面插件(SWT + JxBrowser)
+plugin/lib/
+plugin/build/
+plugin/dist/
+
+# 交付用的对接包(jar 等构建产物的副本)
+对接包/
+
+# 内部工作清单
+定制清单.md

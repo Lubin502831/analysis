@@ -1,0 +1,12 @@
+listen: :18090
+db_path: data/fund.db
+upload_dir: data/uploads
+ollama_url: http://localhost:11434
+model: qwen3:8b
+fast_flow_minutes: 12
+direct_query_mode: true
+group_files_by_owner: true
+dedupe_by_ref: false
+merge_internal: false
+exclude_hedge: false
+exclude_daily: false
