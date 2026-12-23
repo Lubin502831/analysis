@@ -123,6 +123,7 @@ cd plugin
 │       └── api/             # fetch + SSE 封装
 ├── build.ps1 / build.sh     # 一键构建
 ├── plugin/                  # 桌面插件(SWT + JxBrowser):悬浮圆 + 功能面板,见 plugin/README.md
+├── Huiyicc/                 # 后端依赖的 SDK 代码副本(claudecode 模块里用到的 19 个包),见 Huiyicc/README.md
 └── data/                    # 运行数据(git 忽略);data/test/ 有示例流水
 ```
 
